@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- glow -->
+    <path android:fillColor="#33E6B95C" android:pathData="M54,20 a34,34 0 1,0 0.1,0 z"/>
+    <!-- left wing -->
+    <path android:fillColor="#E6B95C" android:pathData="M52,52 C44,38 32,32 20,36 C24,42 22,48 26,52 C24,58 28,64 34,66 C38,62 44,58 52,58 Z"/>
+    <!-- right wing -->
+    <path android:fillColor="#E6B95C" android:pathData="M56,52 C64,38 76,32 88,36 C84,42 86,48 82,52 C84,58 80,64 74,66 C70,62 64,58 56,58 Z"/>
+    <path android:strokeColor="#F8DC94" android:strokeWidth="1.2" android:fillColor="#00000000" android:pathData="M48,50 L28,40 M46,54 L30,50 M56,50 L80,40 M58,54 L78,50"/>
+    <!-- shield -->
+    <path android:fillColor="#10172D" android:strokeColor="#F8DC94" android:strokeWidth="2" android:pathData="M54,44 L66,49 L65,64 Q54,76 43,64 L42,49 Z"/>
+    <!-- cross on shield -->
+    <path android:fillColor="#F8DC94" android:pathData="M52.5,50 L55.5,50 L55.5,57 L61,57 L61,60 L55.5,60 L55.5,70 L52.5,70 L52.5,60 L47,60 L47,57 L52.5,57 Z"/>
+    <!-- halo -->
+    <path android:strokeColor="#F8DC94" android:strokeWidth="2" android:fillColor="#00000000" android:pathData="M44,36 a10,3.5 0 1,0 20,0 a10,3.5 0 1,0 -20,0 z"/>
+</vector>
